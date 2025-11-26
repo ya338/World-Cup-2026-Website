@@ -1,0 +1,50 @@
+/* DEVELOPER: Yousef Abrahem, IS117-005, Fall 2025 */
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Hero section styling for home page */
+.hero-section {
+    background: linear-gradient(135deg, #006400, #00a86b);
+    color: #ffffff;
+}
+
+.hero-img {
+    max-height: 320px;
+    object-fit: cover;
+}
+
+/* Group cards on Teams page */
+.group-card {
+    border: 1px solid #dee2e6;
+}
+
+/* General spacing */
+section {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* Links in footer */
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Ensure images scale responsively */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    font-size: calc(17px + .2vw);
+}
+
+ul.list-unstyled li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
