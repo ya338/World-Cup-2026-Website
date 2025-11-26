@@ -43,7 +43,7 @@ body {
 }
 
 .sticky-footer {
-    position: fixed:
+    position: fixed;
     left: 0;
     width: 100%;
     z-index: 1030;
